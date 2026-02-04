@@ -1,0 +1,9 @@
+@echo off
+echo Starting Disease Prediction Frontend...
+echo Installing dependencies...
+npm install
+
+echo Starting React development server...
+npm start
+
+pause
